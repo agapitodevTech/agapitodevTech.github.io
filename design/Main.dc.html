@@ -253,23 +253,24 @@ a{color:#1F4FD1}a:hover{color:#163C9E}
         <span style="font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: {{accent}}">Customer data warehouse</span>
         <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.15">One home for all of your customer data</h2>
         <p style="margin: 0; font-size: 18px; color: #4A5464">We design, build and manage an enterprise customer data warehouse on Snowflake or BigQuery, set up in your own cloud account. Your data stays yours, under your security and access rules, and every team works from the same numbers.</p>
+        <p style="margin: 0; font-size: 18px; color: #4A5464">Organized in a medallion architecture, raw to clean to business-ready, so every number can be traced back to its source and personal data is controlled in one place. Built for auditability and privacy.</p>
       </div>
       <div style="display: flex; flex-direction: column; gap: 16px; flex: 1 1 380px; min-width: 0">
         <div style="display: flex; gap: 14px; align-items: flex-start">
           <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: {{accent}}; min-width: 28px">01</span>
-          <span><strong style="font-weight: 600">Connect.</strong> Orders, POS, ecommerce, email, CRM, ads and web analytics loaded automatically, with no manual exports.</span>
+          <span><strong style="font-weight: 600">Bronze: raw.</strong> Orders, POS, ecommerce, email, CRM, ads and web analytics loaded automatically and kept as-is, with full history for audits.</span>
         </div>
         <div style="display: flex; gap: 14px; align-items: flex-start">
           <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: {{accent}}; min-width: 28px">02</span>
-          <span><strong style="font-weight: 600">Unify.</strong> Records matched into one profile per customer, with clear rules for duplicates and changes.</span>
+          <span><strong style="font-weight: 600">Silver: clean.</strong> Deduplicated and standardized, one profile per customer, with personal data masked or restricted and opt-outs and deletions carried through.</span>
         </div>
         <div style="display: flex; gap: 14px; align-items: flex-start">
           <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: {{accent}}; min-width: 28px">03</span>
-          <span><strong style="font-weight: 600">Model.</strong> Trusted tables for customers, orders, revenue and campaigns, documented in plain language.</span>
+          <span><strong style="font-weight: 600">Gold: business-ready.</strong> Trusted tables for customers, revenue, segments and campaigns, documented in plain language.</span>
         </div>
         <div style="display: flex; gap: 14px; align-items: flex-start">
           <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: {{accent}}; min-width: 28px">04</span>
-          <span><strong style="font-weight: 600">Use.</strong> Feed dashboards, segments and email and CRM platforms from the same source of truth.</span>
+          <span><strong style="font-weight: 600">Use.</strong> Dashboards, email and CRM platforms and AI read only from gold, each with its own access rules.</span>
         </div>
       </div>
     </div>
@@ -342,6 +343,7 @@ a{color:#1F4FD1}a:hover{color:#163C9E}
         <span style="padding: 8px 14px; border-radius: 999px; background: #EEF2FA; font-size: 15px">A/B testing</span>
         <span style="padding: 8px 14px; border-radius: 999px; background: #EEF2FA; font-size: 15px">ABC analysis</span>
         <span style="padding: 8px 14px; border-radius: 999px; background: #EEF2FA; font-size: 15px">Anomaly &amp; fraud checks</span>
+        <span style="padding: 8px 14px; border-radius: 999px; background: #EEF2FA; font-size: 15px">Medallion architecture</span>
         <span style="padding: 8px 14px; border-radius: 999px; background: #EEF2FA; font-size: 15px">Dimensional data modeling</span>
       </div>
     </div>
